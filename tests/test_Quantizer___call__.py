@@ -18,8 +18,7 @@ def test_quantize_01():
     result = nauert.quantize(q_events)
     staff = abjad.Staff([result], lilypond_type="RhythmicStaff")
     score = abjad.Score([staff])
-    assert abjad.lilypond(score) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(score) == abjad.string.normalize(r"""
         \new Score
         <<
             \new RhythmicStaff
@@ -36,8 +35,7 @@ def test_quantize_01():
                 }
             }
         >>
-        """
-    ), print(abjad.lilypond(score))
+        """), print(abjad.lilypond(score))
 
 
 def test_Quantize_02():
@@ -47,8 +45,7 @@ def test_Quantize_02():
     result = nauert.quantize(q_events, attack_point_optimizer=optimizer)
     staff = abjad.Staff([result], lilypond_type="RhythmicStaff")
     score = abjad.Score([staff])
-    assert abjad.lilypond(score) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(score) == abjad.string.normalize(r"""
         \new Score
         <<
             \new RhythmicStaff
@@ -68,8 +65,7 @@ def test_Quantize_02():
                 }
             }
         >>
-        """
-    ), print(abjad.lilypond(score))
+        """), print(abjad.lilypond(score))
 
 
 def test_Quantize_03():
@@ -84,8 +80,7 @@ def test_Quantize_03():
 
     score = abjad.Score([abjad.Staff([result])])
 
-    assert abjad.lilypond(score) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(score) == abjad.string.normalize(r"""
         \new Score
         <<
             \new Staff
@@ -120,8 +115,7 @@ def test_Quantize_03():
                 }
             }
         >>
-        """
-    ), print(abjad.lilypond(score))
+        """), print(abjad.lilypond(score))
 
 
 def test_Quantize_04():
@@ -132,8 +126,7 @@ def test_Quantize_04():
     staff = abjad.Staff([result], lilypond_type="RhythmicStaff")
     score = abjad.Score([staff])
 
-    assert abjad.lilypond(score) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(score) == abjad.string.normalize(r"""
         \new Score
         <<
             \new RhythmicStaff
@@ -166,8 +159,7 @@ def test_Quantize_04():
                 }
             }
         >>
-        """
-    ), print(abjad.lilypond(score))
+        """), print(abjad.lilypond(score))
 
 
 def test_Quantize_05():
@@ -189,8 +181,7 @@ def test_Quantize_05():
     staff = abjad.Staff([result], lilypond_type="RhythmicStaff")
     score = abjad.Score([staff])
 
-    assert abjad.lilypond(score) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(score) == abjad.string.normalize(r"""
         \new Score
         <<
             \new RhythmicStaff
@@ -240,8 +231,7 @@ def test_Quantize_05():
                 }
             }
         >>
-        """
-    ), print(abjad.lilypond(score))
+        """), print(abjad.lilypond(score))
 
 
 def test_Quantize_06():
@@ -252,8 +242,7 @@ def test_Quantize_06():
     staff = abjad.Staff([result], lilypond_type="RhythmicStaff")
     score = abjad.Score([staff])
 
-    assert abjad.lilypond(score) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(score) == abjad.string.normalize(r"""
         \new Score
         <<
             \new RhythmicStaff
@@ -277,8 +266,7 @@ def test_Quantize_06():
                 }
             }
         >>
-        """
-    ), print(abjad.lilypond(score))
+        """), print(abjad.lilypond(score))
 
 
 def test_Quantize_07():
@@ -289,8 +277,7 @@ def test_Quantize_07():
     staff = abjad.Staff([result], lilypond_type="RhythmicStaff")
     score = abjad.Score([staff])
 
-    assert abjad.lilypond(score) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(score) == abjad.string.normalize(r"""
         \new Score
         <<
             \new RhythmicStaff
@@ -322,8 +309,7 @@ def test_Quantize_07():
                 }
             }
         >>
-        """
-    ), print(abjad.lilypond(score))
+        """), print(abjad.lilypond(score))
 
 
 def test_Quantize_08():
@@ -345,8 +331,7 @@ def test_Quantize_08():
     staff = abjad.Staff([result], lilypond_type="RhythmicStaff")
     score = abjad.Score([staff])
 
-    assert abjad.lilypond(score) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(score) == abjad.string.normalize(r"""
         \new Score
         <<
             \new RhythmicStaff
@@ -388,8 +373,7 @@ def test_Quantize_08():
                 }
             }
         >>
-        """
-    ), print(abjad.lilypond(score))
+        """), print(abjad.lilypond(score))
 
 
 def test_Quantize_09():
@@ -429,8 +413,7 @@ def test_Quantize_10():
     )
     result = nauert.quantize(q_event_sequence, grace_handler=grace_handler)
     string = abjad.lilypond(result)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \new Voice
         {
             {
@@ -450,8 +433,7 @@ def test_Quantize_10():
                 <g' d''>8
             }
         }
-        """
-    ), print(string)
+        """), print(string)
     assert_q_event_attachments(result, all_attachments)
 
 
@@ -491,8 +473,7 @@ def test_Quantize_11():
     staff = abjad.Staff([result])
     abjad.Score([staff], name="Score")
     string = abjad.lilypond(staff)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \new Staff
         {
             \new Voice
@@ -512,8 +493,7 @@ def test_Quantize_11():
                 }
             }
         }
-        """
-    ), print(string)
+        """), print(string)
     assert_q_event_attachments(result, all_attachments)
 
 
@@ -534,8 +514,7 @@ def test_Quantize_12():
     staff = abjad.Staff([result])
     abjad.Score([staff], name="Score")
     string = abjad.lilypond(staff)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \new Staff
         {
             \new Voice
@@ -572,8 +551,7 @@ def test_Quantize_12():
                 }
             }
         }
-        """
-    ), print(string)
+        """), print(string)
     assert_q_event_attachments(result, all_attachments)
 
 
@@ -592,8 +570,7 @@ def test_Quantize_13():
     staff = abjad.Staff([result])
     abjad.Score([staff], name="Score")
     string = abjad.lilypond(staff)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \new Staff
         {
             \new Voice
@@ -635,8 +612,7 @@ def test_Quantize_13():
                 }
             }
         }
-        """
-    ), print(string)
+        """), print(string)
 
 
 def test_Quantize_14():
@@ -660,8 +636,7 @@ def test_Quantize_14():
     staff = abjad.Staff([result])
     abjad.Score([staff], name="Score")
     string = abjad.lilypond(staff)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \new Staff
         {
             \new Voice
@@ -687,8 +662,7 @@ def test_Quantize_14():
                 }
             }
         }
-        """
-    ), print(string)
+        """), print(string)
 
 
 def test_Quantize_15():
@@ -714,8 +688,7 @@ def test_Quantize_15():
     staff = abjad.Staff([result])
     abjad.Score([staff], name="Score")
     string = abjad.lilypond(staff)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \new Staff
         {
             \new Voice
@@ -739,8 +712,7 @@ def test_Quantize_15():
                 }
             }
         }
-        """
-    ), print(string)
+        """), print(string)
 
 
 def test_Quantize_16():
@@ -770,8 +742,7 @@ def test_Quantize_16():
     staff = abjad.Staff([result])
     abjad.Score([staff], name="Score")
     string = abjad.lilypond(staff)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \new Staff
         {
             \new Voice
@@ -802,6 +773,5 @@ def test_Quantize_16():
                 }
             }
         }
-        """
-    ), print(string)
+        """), print(string)
     assert_q_event_attachments(result, all_attachments[1:])

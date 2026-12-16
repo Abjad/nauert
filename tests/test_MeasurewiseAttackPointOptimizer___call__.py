@@ -37,8 +37,7 @@ def test_MeasurewiseAttackPointOptimizer___call___01():
     attack_point_optimizer = nauert.MeasurewiseAttackPointOptimizer()
     attack_point_optimizer(container, time_signature)
     string = abjad.lilypond(container)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         {
             \tuplet 11/8
             {
@@ -51,5 +50,4 @@ def test_MeasurewiseAttackPointOptimizer___call___01():
                 r4
             }
         }
-        """
-    ), print(string)
+        """), print(string)

@@ -37,8 +37,7 @@ def test_MeasurewiseAttackPointOptimizer___call___01():
     attack_point_optimizer = nauert.MeasurewiseAttackPointOptimizer()
     attack_point_optimizer(container, time_signature)
     string = abjad.lilypond(container)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         {
             \tuplet 11/8
             {
@@ -51,8 +50,7 @@ def test_MeasurewiseAttackPointOptimizer___call___01():
                 r4
             }
         }
-        """
-    ), print(string)
+        """), print(string)
 
 
 def test_annotations_survive_measurewise_attack_point_optimimzer():
@@ -69,8 +67,7 @@ def test_annotations_survive_measurewise_attack_point_optimimzer():
     attack_point_optimizer = nauert.MeasurewiseAttackPointOptimizer()
     attack_point_optimizer(container, time_signature)
     string = abjad.lilypond(container)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         {
             c'4
             c'8
@@ -79,8 +76,7 @@ def test_annotations_survive_measurewise_attack_point_optimimzer():
             c'4
             c'4
         }
-        """
-    )
+        """)
     assert (
         abjad.get.annotation(container[0], "q_event_attachments") == "test_indicator_0"
     )
@@ -96,14 +92,12 @@ def test_annotations_survive_naive_attack_point_optimimzer():
     attack_point_optimizer = nauert.NaiveAttackPointOptimizer()
     attack_point_optimizer(container)
     string = abjad.lilypond(container)
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         {
             c'4
             c'8
             c'4.
             c'4
         }
-        """
-    )
+        """)
     assert abjad.get.annotation(container[0], "test_annotation") == "test_indicator"

@@ -11,8 +11,7 @@ def test_DiscardingGraceHandler___call___01():
         tuple(zip(durations, pitches, strict=True))
     )
     result = nauert.quantize(q_event_sequence, grace_handler=grace_handler)
-    assert abjad.lilypond(result) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(result) == abjad.string.normalize(r"""
         \new Voice
         {
             {
@@ -24,8 +23,7 @@ def test_DiscardingGraceHandler___call___01():
                 r4
             }
         }
-        """
-    ), print(abjad.lilypond(result))
+        """), print(abjad.lilypond(result))
     assert len(grace_handler.discarded_q_events) == 3
     assert grace_handler.discarded_q_events[0] == (
         nauert.PitchedQEvent(abjad.duration.offset(1000), [1]),

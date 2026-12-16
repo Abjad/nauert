@@ -83,8 +83,7 @@ def test_QGrid___call___02():
     q_grid.fit_q_events([a, b, c, d, e, f, g])
     result = q_grid(abjad.Duration(1, 4))
     assert isinstance(result, list) and len(result) == 1
-    assert abjad.lilypond(result[0]) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(result[0]) == abjad.string.normalize(r"""
         \tuplet 3/2
         {
             c'8
@@ -97,8 +96,7 @@ def test_QGrid___call___02():
                 c'16
             }
         }
-        """
-    ), print(format(result[0]))
+        """), print(format(result[0]))
 
     leaves = abjad.select.leaves(result[0])
     leaf = leaves[0]
@@ -160,13 +158,11 @@ def test_QGrid___call___03():
     result = q_grid(abjad.Duration(1, 3))
     abjad.makers.tweak_tuplet_bracket_edge_height(result)
     assert isinstance(result, list) and len(result) == 1
-    assert abjad.lilypond(result[0]) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(result[0]) == abjad.string.normalize(r"""
         \tweak edge-height #'(0.7 . 0)
         \tuplet 3/2
         {
             c'4
             c'4
         }
-        """
-    ), print(format(result[0]))
+        """), print(format(result[0]))

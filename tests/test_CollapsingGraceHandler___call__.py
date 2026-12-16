@@ -11,8 +11,7 @@ def test_CollapsingGraceHandler___call___01():
         tuple(zip(durations, pitches, strict=True))
     )
     result = nauert.quantize(q_event_sequence, grace_handler=grace_handler)
-    assert abjad.lilypond(result) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(result) == abjad.string.normalize(r"""
         \new Voice
         {
             {
@@ -24,8 +23,7 @@ def test_CollapsingGraceHandler___call___01():
                 r4
             }
         }
-        """
-    ), print(abjad.lilypond(result))
+        """), print(abjad.lilypond(result))
 
 
 def test_CollapsingGraceHandler___call___02():
@@ -36,8 +34,7 @@ def test_CollapsingGraceHandler___call___02():
         tuple(zip(durations, pitches, strict=True))
     )
     result = nauert.quantize(q_event_sequence, grace_handler=grace_handler)
-    assert abjad.lilypond(result) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(result) == abjad.string.normalize(r"""
         \new Voice
         {
             {
@@ -49,8 +46,7 @@ def test_CollapsingGraceHandler___call___02():
                 r4
             }
         }
-        """
-    ), print(abjad.lilypond(result))
+        """), print(abjad.lilypond(result))
 
 
 def test_CollapsingGraceHandler___call___03():
@@ -61,8 +57,7 @@ def test_CollapsingGraceHandler___call___03():
         tuple(zip(durations, pitches, strict=True))
     )
     result = nauert.quantize(q_event_sequence, grace_handler=grace_handler)
-    assert abjad.lilypond(result) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(result) == abjad.string.normalize(r"""
         \new Voice
         {
             {
@@ -74,8 +69,7 @@ def test_CollapsingGraceHandler___call___03():
                 r4
             }
         }
-        """
-    ), print(abjad.lilypond(result))
+        """), print(abjad.lilypond(result))
 
 
 def test_CollapsingGraceHandler___call___04():
@@ -86,8 +80,7 @@ def test_CollapsingGraceHandler___call___04():
         tuple(zip(durations, pitches, strict=True))
     )
     result = nauert.quantize(q_event_sequence, grace_handler=grace_handler)
-    assert abjad.lilypond(result) == abjad.string.normalize(
-        r"""
+    assert abjad.lilypond(result) == abjad.string.normalize(r"""
         \new Voice
         {
             {
@@ -99,5 +92,4 @@ def test_CollapsingGraceHandler___call___04():
                 r4
             }
         }
-        """
-    ), print(abjad.lilypond(result))
+        """), print(abjad.lilypond(result))
