@@ -1,18 +1,18 @@
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "nauert"
 version = "3.31"
 description = "Nauert extends Abjad with tools for rhythm quantization."
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 readme = "README.md"
 requires-python = ">=3.14"
 keywords = ["lilypond", "music composition", "music notation"]
 classifiers = [
     "Development Status :: 3 - Alpha",
-    "License :: OSI Approved :: GNU General Public License (GPL)",
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
     "Topic :: Artistic Software"
@@ -38,13 +38,13 @@ doctest_optionflags = "ELLIPSIS NORMALIZE_WHITESPACE"
 testpaths = ["source", "tests"]
 
 [tool.setuptools]
-include-package-data = true
-packages = ["nauert"]
+include-package-data = false
 package-dir = { "" = "source" }
 
-[tool.setuptools.package-data]
-"*" = ["LICENSE", "README.md", "conftest.py"]
-"nauert" = ["**/*"]
+[tool.setuptools.packages.find]
+where = ["source"]
+include = ["nauert", "nauert.*"]
+namespaces = false
 
-[tool.setuptools.exclude-package-data]
-"*" = ["docs/*"]
+[tool.setuptools.package-data]
+nauert = ["py.typed"]
