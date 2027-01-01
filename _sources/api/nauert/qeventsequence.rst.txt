@@ -37,9 +37,7 @@ qeventsequence
       :nosignatures:
 
       __contains__
-      __eq__
       __getitem__
-      __hash__
       __iter__
       __len__
       duration_in_ms
@@ -60,11 +58,7 @@ qeventsequence
 
    .. automethod:: QEventSequence.__contains__
 
-   .. automethod:: QEventSequence.__eq__
-
    .. automethod:: QEventSequence.__getitem__
-
-   .. automethod:: QEventSequence.__hash__
 
    .. automethod:: QEventSequence.__iter__
 

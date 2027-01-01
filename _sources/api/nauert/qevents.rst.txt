@@ -37,7 +37,6 @@ qevents
       :nosignatures:
 
       __lt__
-      __repr__
       attachments
       from_offset_pitches_attachments
       index
@@ -51,8 +50,6 @@ qevents
       :class: class-header
 
    .. automethod:: QEvent.__lt__
-
-   .. automethod:: QEvent.__repr__
 
    .. raw:: html
 
@@ -109,9 +106,6 @@ qevents
    .. autosummary::
       :nosignatures:
 
-      __eq__
-      __hash__
-      __repr__
       attachments
       pitches
 
@@ -122,15 +116,9 @@ qevents
    .. rubric:: Special methods
       :class: class-header
 
-   .. automethod:: PitchedQEvent.__eq__
-
-   .. automethod:: PitchedQEvent.__hash__
-
    .. container:: inherited
 
       .. automethod:: PitchedQEvent.__lt__
-
-   .. automethod:: PitchedQEvent.__repr__
 
    .. raw:: html
 
@@ -181,8 +169,6 @@ qevents
    .. autosummary::
       :nosignatures:
 
-      __eq__
-      __hash__
       attachments
 
    .. raw:: html
@@ -192,17 +178,9 @@ qevents
    .. rubric:: Special methods
       :class: class-header
 
-   .. automethod:: SilentQEvent.__eq__
-
-   .. automethod:: SilentQEvent.__hash__
-
    .. container:: inherited
 
       .. automethod:: SilentQEvent.__lt__
-
-   .. container:: inherited
-
-      .. automethod:: SilentQEvent.__repr__
 
    .. raw:: html
 
@@ -245,33 +223,12 @@ qevents
 
       <hr/>
 
-   .. rubric:: Attributes Summary
-      :class: class-header
-
-   .. autosummary::
-      :nosignatures:
-
-      __eq__
-      __hash__
-
-   .. raw:: html
-
-      <hr/>
-
    .. rubric:: Special methods
       :class: class-header
-
-   .. automethod:: TerminalQEvent.__eq__
-
-   .. automethod:: TerminalQEvent.__hash__
 
    .. container:: inherited
 
       .. automethod:: TerminalQEvent.__lt__
-
-   .. container:: inherited
-
-      .. automethod:: TerminalQEvent.__repr__
 
    .. raw:: html
 

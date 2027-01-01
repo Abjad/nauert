@@ -37,9 +37,6 @@ searchtrees
       :nosignatures:
 
       __call__
-      __eq__
-      __hash__
-      __repr__
       default_definition
       definition
 
@@ -51,12 +48,6 @@ searchtrees
       :class: class-header
 
    .. automethod:: SearchTree.__call__
-
-   .. automethod:: SearchTree.__eq__
-
-   .. automethod:: SearchTree.__hash__
-
-   .. automethod:: SearchTree.__repr__
 
    .. raw:: html
 
@@ -107,18 +98,6 @@ searchtrees
 
       .. automethod:: UnweightedSearchTree.__call__
 
-   .. container:: inherited
-
-      .. automethod:: UnweightedSearchTree.__eq__
-
-   .. container:: inherited
-
-      .. automethod:: UnweightedSearchTree.__hash__
-
-   .. container:: inherited
-
-      .. automethod:: UnweightedSearchTree.__repr__
-
    .. raw:: html
 
       <hr/>
@@ -157,18 +136,6 @@ searchtrees
    .. container:: inherited
 
       .. automethod:: WeightedSearchTree.__call__
-
-   .. container:: inherited
-
-      .. automethod:: WeightedSearchTree.__eq__
-
-   .. container:: inherited
-
-      .. automethod:: WeightedSearchTree.__hash__
-
-   .. container:: inherited
-
-      .. automethod:: WeightedSearchTree.__repr__
 
    .. raw:: html
 

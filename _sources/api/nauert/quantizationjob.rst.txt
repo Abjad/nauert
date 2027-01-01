@@ -37,9 +37,6 @@ quantizationjob
       :nosignatures:
 
       __call__
-      __eq__
-      __hash__
-      __repr__
       job_id
       q_event_proxies
       q_grids
@@ -53,12 +50,6 @@ quantizationjob
       :class: class-header
 
    .. automethod:: QuantizationJob.__call__
-
-   .. automethod:: QuantizationJob.__eq__
-
-   .. automethod:: QuantizationJob.__hash__
-
-   .. automethod:: QuantizationJob.__repr__
 
    .. raw:: html
 

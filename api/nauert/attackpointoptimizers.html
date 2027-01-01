@@ -6,21 +6,20 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>attackpointoptimizers &mdash; Nauert  documentation</title>
+  <title>attackpointoptimizers &mdash; Nauert 4.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/abjad.css?v=582143d1" />
       <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
       <link rel="stylesheet" type="text/css" href="../../_static/uqbar.css?v=e6773f5c" />
 
   
-    <link rel="canonical" href="https://abjad.github.io/nauertapi/nauert/attackpointoptimizers.html"/>
+    <link rel="canonical" href="https://abjad.github.io/nauert/api/nauert/attackpointoptimizers.html" />
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="../../_static/doctools.js?v=9bcbadda"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-      <script src="../../_static/ga.js"></script>
+      <script src="../../_static/documentation_options.js?v=9f5556dd"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../_static/toggleprompt.js?v=5801b3bb"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -33,11 +32,11 @@
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #BB2299" >
+        <div class="wy-side-nav-search"  style="background: #004488" >
 
 
     <a href="../../index.html" class="icon icon-home" alt="Documentation
-    Home"> Nauert 3.31
+    Home"> Nauert 4.0
 
 
 
@@ -64,7 +63,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #BB2299" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #004488" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="../../index.html">Nauert</a>
       </nav>
@@ -82,7 +81,7 @@
   <section id="module-nauert.attackpointoptimizers">
 <span id="attackpointoptimizers"></span><span id="nauert-attackpointoptimizers"></span><h1>attackpointoptimizers<a class="headerlink" href="#module-nauert.attackpointoptimizers" title="Link to this heading"></a></h1>
 <div class="svg-container docutils container">
-<div class="graphviz"><object data="../../_images/inheritance-160684478ff9e86b3f935081e3ec7cecc440bb7a.svg" type="image/svg+xml" class="inheritance graphviz">
+<div class="graphviz"><object data="../../_images/inheritance-f4c205e3c6828069f7c6eacb8b996be1f4b09ba1.svg" type="image/svg+xml" class="inheritance graphviz">
 <p class="warning">digraph InheritanceGraph {
     graph [bgcolor=transparent,
         color=lightsteelblue2,
@@ -115,7 +114,7 @@
     subgraph cluster_builtins {
         graph [label=builtins];
         node [color=2];
-        &quot;builtins.object&quot; [URL=&quot;https://docs.python.org/3/library/functions.html#object&quot;,
+        &quot;builtins.object&quot; [URL=&quot;https://docs.python.org/3/builtins/functions.html#object&quot;,
             label=object,
             target=_top];
     }
@@ -162,7 +161,7 @@
 </table>
 <dl class="py class">
 <dt class="sig sig-object py" id="nauert.attackpointoptimizers.AttackPointOptimizer">
-<em class="property"><span class="pre">abstract</span> </em><em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">nauert.attackpointoptimizers.</span></span><span class="sig-name descname"><span class="pre">AttackPointOptimizer</span></span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#AttackPointOptimizer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.AttackPointOptimizer" title="Link to this definition"></a></dt>
+<em class="property"><span class="pre">abstract</span> </em><span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">nauert.attackpointoptimizers.</span></span><span class="sig-name descname"><span class="pre">AttackPointOptimizer</span></span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#AttackPointOptimizer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.AttackPointOptimizer" title="Link to this definition"></a></dt>
 <dd><p>Abstract attack-point optimizer.</p>
 <p>Attack-point optimizers may alter the number, order, and individual
 durations of leaves in a logical tie, but may not alter the overall
@@ -179,7 +178,7 @@ duration of that logical tie.</p>
 <hr/><p class="class-header rubric">Special methods</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="nauert.attackpointoptimizers.AttackPointOptimizer.__call__">
-<em class="property"><span class="pre">overridden</span> </em><em class="property"><span class="pre">abstract</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">argument</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#AttackPointOptimizer.__call__"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.AttackPointOptimizer.__call__" title="Link to this definition"></a></dt>
+<em class="property"><span class="pre">overridden</span> </em><span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">argument</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#AttackPointOptimizer.__call__"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.AttackPointOptimizer.__call__" title="Link to this definition"></a></dt>
 <dd><p>Calls attack-point optimizer.</p>
 </dd></dl>
 
@@ -201,14 +200,17 @@ duration of that logical tie.</p>
 </table>
 <dl class="py class">
 <dt class="sig sig-object py" id="nauert.attackpointoptimizers.MeasurewiseAttackPointOptimizer">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">nauert.attackpointoptimizers.</span></span><span class="sig-name descname"><span class="pre">MeasurewiseAttackPointOptimizer</span></span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#MeasurewiseAttackPointOptimizer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.MeasurewiseAttackPointOptimizer" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">nauert.attackpointoptimizers.</span></span><span class="sig-name descname"><span class="pre">MeasurewiseAttackPointOptimizer</span></span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#MeasurewiseAttackPointOptimizer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.MeasurewiseAttackPointOptimizer" title="Link to this definition"></a></dt>
 <dd><p>Measurewise attack-point optimizer.</p>
 <p>Attempts to optimize attack points in an expression with regard to the
 effective time signature of that expression.</p>
 <p>Only acts on measures.</p>
 <div class="example docutils container">
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">(</span><span class="s2">&quot;c&#39;8 d&#39;8 e&#39;8 f&#39;8 g&#39;8 a&#39;8 b&#39;8 c&#39;&#39;8&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">staff</span><span class="p">)</span>  
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">(</span><span class="s2">"c'8 d'8 e'8 f'8 g'8 a'8 b'8 c''8"</span><span class="p">)</span>
+<span class="go">WARNING: yacc table file version is out of date</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">staff</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
@@ -228,7 +230,7 @@ effective time signature of that expression.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">voice</span> <span class="o">=</span> <span class="n">nauert</span><span class="o">.</span><span class="n">quantize</span><span class="p">(</span><span class="n">q_events</span><span class="p">,</span> <span class="n">q_schema</span><span class="o">=</span><span class="n">q_schema</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">([</span><span class="n">voice</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">score</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Score</span><span class="p">([</span><span class="n">staff</span><span class="p">])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
@@ -244,7 +246,7 @@ effective time signature of that expression.</p>
 <span class="gp">... </span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">([</span><span class="n">voice</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">score</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Score</span><span class="p">([</span><span class="n">staff</span><span class="p">])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
@@ -261,7 +263,7 @@ effective time signature of that expression.</p>
 <hr/><p class="class-header rubric">Special methods</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="nauert.attackpointoptimizers.MeasurewiseAttackPointOptimizer.__call__">
-<em class="property"><span class="pre">overridden</span> </em><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">argument</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Container</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time_signature</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">TimeSignature</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/constants.html#None" title="(in Python v3.14)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/library/constants.html#None" title="(in Python v3.14)"><span class="pre">None</span></a></span></span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#MeasurewiseAttackPointOptimizer.__call__"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.MeasurewiseAttackPointOptimizer.__call__" title="Link to this definition"></a></dt>
+<em class="property"><span class="pre">overridden</span> </em><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">argument</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Container</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time_signature</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">TimeSignature</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#MeasurewiseAttackPointOptimizer.__call__"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.MeasurewiseAttackPointOptimizer.__call__" title="Link to this definition"></a></dt>
 <dd><p>Calls measurewise attack-point optimizer.</p>
 </dd></dl>
 
@@ -269,15 +271,15 @@ effective time signature of that expression.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="nauert.attackpointoptimizers.NaiveAttackPointOptimizer">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">nauert.attackpointoptimizers.</span></span><span class="sig-name descname"><span class="pre">NaiveAttackPointOptimizer</span></span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#NaiveAttackPointOptimizer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.NaiveAttackPointOptimizer" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">nauert.attackpointoptimizers.</span></span><span class="sig-name descname"><span class="pre">NaiveAttackPointOptimizer</span></span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#NaiveAttackPointOptimizer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.NaiveAttackPointOptimizer" title="Link to this definition"></a></dt>
 <dd><p>Naive attack-point optimizer. (The default attack-point optimizer)</p>
 <p>Optimizes attack points by fusing tie leaves within logical ties with leaf
 durations decreasing monotonically.</p>
 <p>Logical ties will be partitioned into sub-logical-ties if leaves are found
 with metronome marks attached.</p>
 <div class="example docutils container">
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">(</span><span class="s2">&quot;c&#39;8 d&#39;8 e&#39;8 f&#39;8 g&#39;8 a&#39;8 b&#39;8 c&#39;&#39;8&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">staff</span><span class="p">)</span>  
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">(</span><span class="s2">"c'8 d'8 e'8 f'8 g'8 a'8 b'8 c''8"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">staff</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
@@ -301,7 +303,7 @@ with metronome marks attached.</p>
 <span class="gp">... </span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">([</span><span class="n">voice</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">score</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Score</span><span class="p">([</span><span class="n">staff</span><span class="p">])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
@@ -326,12 +328,12 @@ with metronome marks attached.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="nauert.attackpointoptimizers.NullAttackPointOptimizer">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">nauert.attackpointoptimizers.</span></span><span class="sig-name descname"><span class="pre">NullAttackPointOptimizer</span></span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#NullAttackPointOptimizer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.NullAttackPointOptimizer" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">nauert.attackpointoptimizers.</span></span><span class="sig-name descname"><span class="pre">NullAttackPointOptimizer</span></span><a class="reference internal" href="../../_modules/nauert/attackpointoptimizers.html#NullAttackPointOptimizer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.attackpointoptimizers.NullAttackPointOptimizer" title="Link to this definition"></a></dt>
 <dd><p>Null attack-point optimizer.</p>
 <p>Performs no attack-point optimization.</p>
 <div class="example docutils container">
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">(</span><span class="s2">&quot;c&#39;8 d&#39;8 e&#39;8 f&#39;8 g&#39;8 a&#39;8 b&#39;8 c&#39;&#39;8&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">staff</span><span class="p">)</span>  
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">(</span><span class="s2">"c'8 d'8 e'8 f'8 g'8 a'8 b'8 c''8"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">staff</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
@@ -355,7 +357,7 @@ with metronome marks attached.</p>
 <span class="gp">... </span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">([</span><span class="n">voice</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">score</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Score</span><span class="p">([</span><span class="n">staff</span><span class="p">])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
@@ -404,9 +406,9 @@ with metronome marks attached.</p>
   <div role="contentinfo">
     <p>
         
-        &copy; Copyright 2016-2025, Joséphine Wolf Oberholtzer &amp; Tsz Kiu Pang.
+        &copy; Copyright 2016-2027, Joséphine Wolf Oberholtzer &amp; Tsz Kiu Pang.
       <span class="lastupdated">
-        Last updated on Oct 31, 2025.
+        Last updated on Jan 01, 2027.
       </span>
 
     </p>

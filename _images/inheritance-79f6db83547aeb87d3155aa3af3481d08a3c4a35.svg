@@ -212,7 +212,7 @@
 
 <ns0:g id="edge43" class="edge">
 <ns0:title>builtins.object-&gt;nauert.qgrid.QGrid</ns0:title>
-<ns0:path fill="none" stroke="lightslategrey" d="M38.55,-898.81C41.32,-966.29 57.43,-1328.02 86.25,-1367 143.57,-1444.52 189.84,-1451 286.25,-1451 816,-80 816,-80 426.62,-1451 501.95,-1451 590.44,-1451.49 636.85,-1451.78" />
+<ns0:path fill="none" stroke="lightslategrey" d="M38.55,-898.81C41.32,-966.29 57.43,-1328.02 86.25,-1367 143.57,-1444.52 189.84,-1451 286.25,-1451 286.25,-1451 286.25,-1451 426.62,-1451 501.95,-1451 590.44,-1451.49 636.85,-1451.78" />
 <ns0:polygon fill="lightslategrey" stroke="lightslategrey" points="636.71,-1455.28 646.74,-1451.85 636.76,-1448.28 636.71,-1455.28" />
 </ns0:g>
 
@@ -423,7 +423,7 @@
 
 <ns0:g id="node4" class="node">
 <ns0:title>builtins.object</ns0:title>
-<ns0:g id="a_node4"><ns0:a ns1:href="https://docs.python.org/3/library/functions.html#object" ns1:title="object" target="_top">
+<ns0:g id="a_node4"><ns0:a ns1:href="https://docs.python.org/3/builtins/functions.html#object" ns1:title="object" target="_top">
 <ns0:path fill="#ccebc5" stroke="#ccebc5" stroke-width="2" d="M51.58,-898C51.58,-898 22.67,-898 22.67,-898 19.33,-898 16,-894.67 16,-891.33 16,-891.33 16,-884.67 16,-884.67 16,-881.33 19.33,-878 22.67,-878 22.67,-878 51.58,-878 51.58,-878 54.92,-878 58.25,-881.33 58.25,-884.67 58.25,-884.67 58.25,-891.33 58.25,-891.33 58.25,-894.67 54.92,-898 51.58,-898" />
 <ns0:text xml:space="preserve" text-anchor="middle" x="37.12" y="-884.5" font-family="Arial" font-size="10.00">object</ns0:text>
 </ns0:a>

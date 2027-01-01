@@ -6,21 +6,20 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>nauert &mdash; Nauert  documentation</title>
+  <title>nauert &mdash; Nauert 4.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/abjad.css?v=582143d1" />
       <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
       <link rel="stylesheet" type="text/css" href="../../_static/uqbar.css?v=e6773f5c" />
 
   
-    <link rel="canonical" href="https://abjad.github.io/nauertapi/nauert/index.html"/>
+    <link rel="canonical" href="https://abjad.github.io/nauert/api/nauert/index.html" />
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="../../_static/doctools.js?v=9bcbadda"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-      <script src="../../_static/ga.js"></script>
+      <script src="../../_static/documentation_options.js?v=9f5556dd"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../_static/toggleprompt.js?v=5801b3bb"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -33,11 +32,11 @@
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #BB2299" >
+        <div class="wy-side-nav-search"  style="background: #004488" >
 
 
     <a href="../../index.html" class="icon icon-home" alt="Documentation
-    Home"> Nauert 3.31
+    Home"> Nauert 4.0
 
 
 
@@ -64,7 +63,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #BB2299" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #004488" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="../../index.html">Nauert</a>
       </nav>
@@ -83,7 +82,7 @@
 <span id="id1"></span><h1>nauert<a class="headerlink" href="#nauert" title="Link to this heading"></a></h1>
 <p id="module-nauert">Extension for quantizing rhythm, based on Paul Nauert’s Q-Grid technique.</p>
 <div class="svg-container docutils container">
-<div class="graphviz"><object data="../../_images/inheritance-fef276f7d9eadf1bb1745aefd5a204ecfc324907.svg" type="image/svg+xml" class="inheritance graphviz">
+<div class="graphviz"><object data="../../_images/inheritance-79f6db83547aeb87d3155aa3af3481d08a3c4a35.svg" type="image/svg+xml" class="inheritance graphviz">
 <p class="warning">digraph InheritanceGraph {
 	graph [bgcolor=transparent,
 		color=lightsteelblue2,
@@ -126,7 +125,7 @@
 	subgraph cluster_builtins {
 		graph [label=builtins];
 		node [color=3];
-		&quot;builtins.object&quot;	[URL=&quot;https://docs.python.org/3/library/functions.html#object&quot;,
+		&quot;builtins.object&quot;	[URL=&quot;https://docs.python.org/3/builtins/functions.html#object&quot;,
 			label=object,
 			target=_top];
 	}
@@ -151,14 +150,14 @@
 		&quot;nauert.attackpointoptimizers.MeasurewiseAttackPointOptimizer&quot;	[URL=&quot;../api/nauert/attackpointoptimizers.html#nauert.attackpointoptimizers.MeasurewiseAttackPointOptimizer&quot;,
 			label=&quot;Measurewise\nAttack\nPoint\nOptimizer&quot;,
 			target=_top];
-		&quot;nauert.attackpointoptimizers.AttackPointOptimizer&quot; -&gt; &quot;nauert.attackpointoptimizers.MeasurewiseAttackPointOptimizer&quot;	[minlen=1];
 		&quot;nauert.attackpointoptimizers.NaiveAttackPointOptimizer&quot;	[URL=&quot;../api/nauert/attackpointoptimizers.html#nauert.attackpointoptimizers.NaiveAttackPointOptimizer&quot;,
 			label=&quot;Naive\nAttack\nPoint\nOptimizer&quot;,
 			target=_top];
-		&quot;nauert.attackpointoptimizers.AttackPointOptimizer&quot; -&gt; &quot;nauert.attackpointoptimizers.NaiveAttackPointOptimizer&quot;	[minlen=2];
 		&quot;nauert.attackpointoptimizers.NullAttackPointOptimizer&quot;	[URL=&quot;../api/nauert/attackpointoptimizers.html#nauert.attackpointoptimizers.NullAttackPointOptimizer&quot;,
 			label=&quot;Null\nAttack\nPoint\nOptimizer&quot;,
 			target=_top];
+		&quot;nauert.attackpointoptimizers.AttackPointOptimizer&quot; -&gt; &quot;nauert.attackpointoptimizers.MeasurewiseAttackPointOptimizer&quot;	[minlen=1];
+		&quot;nauert.attackpointoptimizers.AttackPointOptimizer&quot; -&gt; &quot;nauert.attackpointoptimizers.NaiveAttackPointOptimizer&quot;	[minlen=2];
 		&quot;nauert.attackpointoptimizers.AttackPointOptimizer&quot; -&gt; &quot;nauert.attackpointoptimizers.NullAttackPointOptimizer&quot;	[minlen=3];
 	}
 	subgraph &quot;cluster_nauert.gracehandlers&quot; {
@@ -206,14 +205,14 @@
 		&quot;nauert.jobhandlers.ParallelJobHandler&quot;	[URL=&quot;../api/nauert/jobhandlers.html#nauert.jobhandlers.ParallelJobHandler&quot;,
 			label=&quot;Parallel\nJob\nHandler&quot;,
 			target=_top];
-		&quot;nauert.jobhandlers.JobHandler&quot; -&gt; &quot;nauert.jobhandlers.ParallelJobHandler&quot;	[minlen=1];
 		&quot;nauert.jobhandlers.SerialJobHandler&quot;	[URL=&quot;../api/nauert/jobhandlers.html#nauert.jobhandlers.SerialJobHandler&quot;,
 			label=&quot;Serial\nJob\nHandler&quot;,
 			target=_top];
-		&quot;nauert.jobhandlers.JobHandler&quot; -&gt; &quot;nauert.jobhandlers.SerialJobHandler&quot;	[minlen=2];
 		&quot;nauert.jobhandlers.ParallelJobHandlerWorker&quot;	[URL=&quot;../api/nauert/jobhandlers.html#nauert.jobhandlers.ParallelJobHandlerWorker&quot;,
 			label=&quot;Parallel\nJob\nHandler\nWorker&quot;,
 			target=_top];
+		&quot;nauert.jobhandlers.JobHandler&quot; -&gt; &quot;nauert.jobhandlers.ParallelJobHandler&quot;	[minlen=1];
+		&quot;nauert.jobhandlers.JobHandler&quot; -&gt; &quot;nauert.jobhandlers.SerialJobHandler&quot;	[minlen=2];
 	}
 	subgraph &quot;cluster_nauert.qeventproxy&quot; {
 		graph [label=&quot;nauert.qeventproxy&quot;];
@@ -233,14 +232,14 @@
 			shape=oval,
 			style=bold,
 			target=_top];
-		&quot;nauert.qevents.QEvent&quot; -&gt; &quot;nauert.qevents.PitchedQEvent&quot;	[minlen=1];
 		&quot;nauert.qevents.SilentQEvent&quot;	[URL=&quot;../api/nauert/qevents.html#nauert.qevents.SilentQEvent&quot;,
 			label=&quot;Silent\nQEvent&quot;,
 			target=_top];
-		&quot;nauert.qevents.QEvent&quot; -&gt; &quot;nauert.qevents.SilentQEvent&quot;	[minlen=2];
 		&quot;nauert.qevents.TerminalQEvent&quot;	[URL=&quot;../api/nauert/qevents.html#nauert.qevents.TerminalQEvent&quot;,
 			label=&quot;Terminal\nQEvent&quot;,
 			target=_top];
+		&quot;nauert.qevents.QEvent&quot; -&gt; &quot;nauert.qevents.PitchedQEvent&quot;	[minlen=1];
+		&quot;nauert.qevents.QEvent&quot; -&gt; &quot;nauert.qevents.SilentQEvent&quot;	[minlen=2];
 		&quot;nauert.qevents.QEvent&quot; -&gt; &quot;nauert.qevents.TerminalQEvent&quot;	[minlen=3];
 	}
 	subgraph &quot;cluster_nauert.qeventsequence&quot; {
@@ -308,10 +307,10 @@
 			shape=oval,
 			style=bold,
 			target=_top];
-		&quot;nauert.qtargetitems.QTargetItem&quot; -&gt; &quot;nauert.qtargetitems.QTargetBeat&quot;	[minlen=1];
 		&quot;nauert.qtargetitems.QTargetMeasure&quot;	[URL=&quot;../api/nauert/qtargetitems.html#nauert.qtargetitems.QTargetMeasure&quot;,
 			label=&quot;QTarget\nMeasure&quot;,
 			target=_top];
+		&quot;nauert.qtargetitems.QTargetItem&quot; -&gt; &quot;nauert.qtargetitems.QTargetBeat&quot;	[minlen=1];
 		&quot;nauert.qtargetitems.QTargetItem&quot; -&gt; &quot;nauert.qtargetitems.QTargetMeasure&quot;	[minlen=2];
 	}
 	subgraph &quot;cluster_nauert.qtargets&quot; {
@@ -349,10 +348,10 @@
 		&quot;nauert.searchtrees.UnweightedSearchTree&quot;	[URL=&quot;../api/nauert/searchtrees.html#nauert.searchtrees.UnweightedSearchTree&quot;,
 			label=&quot;Unweighted\nSearch\nTree&quot;,
 			target=_top];
-		&quot;nauert.searchtrees.SearchTree&quot; -&gt; &quot;nauert.searchtrees.UnweightedSearchTree&quot;	[minlen=1];
 		&quot;nauert.searchtrees.WeightedSearchTree&quot;	[URL=&quot;../api/nauert/searchtrees.html#nauert.searchtrees.WeightedSearchTree&quot;,
 			label=&quot;Weighted\nSearch\nTree&quot;,
 			target=_top];
+		&quot;nauert.searchtrees.SearchTree&quot; -&gt; &quot;nauert.searchtrees.UnweightedSearchTree&quot;	[minlen=1];
 		&quot;nauert.searchtrees.SearchTree&quot; -&gt; &quot;nauert.searchtrees.WeightedSearchTree&quot;	[minlen=2];
 	}
 	subgraph &quot;cluster_uqbar.containers.unique_tree&quot; {
@@ -360,8 +359,8 @@
 		node [color=2];
 		&quot;uqbar.containers.unique_tree.UniqueTreeContainer&quot;	[label=&quot;Unique\nTree\nContainer&quot;];
 		&quot;uqbar.containers.unique_tree.UniqueTreeList&quot;	[label=&quot;Unique\nTree\nList&quot;];
-		&quot;uqbar.containers.unique_tree.UniqueTreeContainer&quot; -&gt; &quot;uqbar.containers.unique_tree.UniqueTreeList&quot;	[minlen=1];
 		&quot;uqbar.containers.unique_tree.UniqueTreeNode&quot;	[label=&quot;Unique\nTree\nNode&quot;];
+		&quot;uqbar.containers.unique_tree.UniqueTreeContainer&quot; -&gt; &quot;uqbar.containers.unique_tree.UniqueTreeList&quot;	[minlen=1];
 		&quot;uqbar.containers.unique_tree.UniqueTreeNode&quot; -&gt; &quot;uqbar.containers.unique_tree.UniqueTreeContainer&quot;	[minlen=1];
 	}
 	&quot;abc.ABC&quot; -&gt; &quot;nauert.attackpointoptimizers.AttackPointOptimizer&quot;;
@@ -468,9 +467,9 @@
   <div role="contentinfo">
     <p>
         
-        &copy; Copyright 2016-2025, Joséphine Wolf Oberholtzer &amp; Tsz Kiu Pang.
+        &copy; Copyright 2016-2027, Joséphine Wolf Oberholtzer &amp; Tsz Kiu Pang.
       <span class="lastupdated">
-        Last updated on Oct 31, 2025.
+        Last updated on Jan 01, 2027.
       </span>
 
     </p>

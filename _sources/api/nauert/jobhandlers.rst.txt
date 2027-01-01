@@ -102,23 +102,16 @@ jobhandlers
 
       <hr/>
 
-   .. rubric:: Special methods
-      :class: class-header
-
-   .. container:: inherited
-
-      .. automethod:: ParallelJobHandlerWorker.__repr__
-
-   .. raw:: html
-
-      <hr/>
-
    .. rubric:: Methods
       :class: class-header
 
    .. container:: inherited
 
       .. automethod:: ParallelJobHandlerWorker.close
+
+   .. container:: inherited
+
+      .. automethod:: ParallelJobHandlerWorker.interrupt
 
    .. container:: inherited
 

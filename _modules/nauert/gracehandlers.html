@@ -5,21 +5,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>nauert.gracehandlers &mdash; Nauert  documentation</title>
+  <title>nauert.gracehandlers &mdash; Nauert 4.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/abjad.css?v=582143d1" />
       <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
       <link rel="stylesheet" type="text/css" href="../../_static/uqbar.css?v=e6773f5c" />
 
   
-    <link rel="canonical" href="https://abjad.github.io/nauert_modules/nauert/gracehandlers.html"/>
+    <link rel="canonical" href="https://abjad.github.io/nauert/_modules/nauert/gracehandlers.html" />
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="../../_static/doctools.js?v=9bcbadda"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-      <script src="../../_static/ga.js"></script>
+      <script src="../../_static/documentation_options.js?v=9f5556dd"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../_static/toggleprompt.js?v=5801b3bb"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -30,11 +29,11 @@
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #BB2299" >
+        <div class="wy-side-nav-search"  style="background: #004488" >
 
 
     <a href="../../index.html" class="icon icon-home" alt="Documentation
-    Home"> Nauert 3.31
+    Home"> Nauert 4.0
 
 
 
@@ -61,7 +60,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #BB2299" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #004488" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="../../index.html">Nauert</a>
       </nav>
@@ -88,7 +87,7 @@
 <div class="viewcode-block" id="GraceHandler">
 <a class="viewcode-back" href="../../api/nauert/gracehandlers.html#nauert.gracehandlers.GraceHandler">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">GraceHandler</span><span class="p">(</span><span class="n">abc</span><span class="o">.</span><span class="n">ABC</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Abstract grace-handler.</span>
 
 <span class="sd">    Determines what pitch, if any, will be selected from a list of ``QEvents``</span>
@@ -99,7 +98,7 @@
 <span class="sd">    should return a pair, where the first item of the pair is a sequence of</span>
 <span class="sd">    pitch tokens or ``None``, and where the second item of the pair is a</span>
 <span class="sd">    ``BeforeGraceContainer`` instance or None.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1">### CLASS VARIABLES ###</span>
 
@@ -120,9 +119,9 @@
         <span class="p">(</span><span class="nb">tuple</span> <span class="o">|</span> <span class="kc">None</span><span class="p">),</span>
         <span class="p">(</span><span class="n">abjad</span><span class="o">.</span><span class="n">BeforeGraceContainer</span> <span class="o">|</span> <span class="kc">None</span><span class="p">),</span>
     <span class="p">]:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Calls grace handler.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">raise</span> <span class="ne">NotImplementedError</span></div>
 </div>
 
@@ -131,7 +130,7 @@
 <div class="viewcode-block" id="CollapsingGraceHandler">
 <a class="viewcode-back" href="../../api/nauert/gracehandlers.html#nauert.gracehandlers.CollapsingGraceHandler">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">CollapsingGraceHandler</span><span class="p">(</span><span class="n">GraceHandler</span><span class="p">):</span>
-<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""</span>
 <span class="sd">    Collapsing grace-handler.</span>
 
 <span class="sd">    Collapses pitch information into a single chord rather than creating a</span>
@@ -159,14 +158,14 @@
 <span class="sd">                {</span>
 <span class="sd">                    \tempo 4=60</span>
 <span class="sd">                    \time 4/4</span>
-<span class="sd">                    c&#39;4</span>
-<span class="sd">                    &lt;c&#39; e&#39; g&#39;&gt;4</span>
+<span class="sd">                    c'4</span>
+<span class="sd">                    &lt;c' e' g'&gt;4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                }</span>
 <span class="sd">            }</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1">### CLASS VARIABLES ###</span>
 
@@ -179,9 +178,9 @@
     <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span> <span class="n">q_events</span><span class="p">:</span> <span class="n">typing</span><span class="o">.</span><span class="n">Sequence</span><span class="p">[</span><span class="n">_qevents</span><span class="o">.</span><span class="n">QEvent</span><span class="p">]</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">abjad</span><span class="o">.</span><span class="n">NamedPitch</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="nb">tuple</span><span class="p">,</span> <span class="kc">None</span><span class="p">]:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Calls collapsing grace handler.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="n">pitches</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">abjad</span><span class="o">.</span><span class="n">NamedPitch</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
         <span class="n">attachments</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">typing</span><span class="o">.</span><span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
         <span class="k">for</span> <span class="n">q_event</span> <span class="ow">in</span> <span class="n">q_events</span><span class="p">:</span>
@@ -196,7 +195,7 @@
 <div class="viewcode-block" id="ConcatenatingGraceHandler">
 <a class="viewcode-back" href="../../api/nauert/gracehandlers.html#nauert.gracehandlers.ConcatenatingGraceHandler">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">ConcatenatingGraceHandler</span><span class="p">(</span><span class="n">GraceHandler</span><span class="p">):</span>
-<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""</span>
 <span class="sd">    Concatenating grace-handler.</span>
 
 <span class="sd">    Concatenates all but the final ``QEvent`` attached to a ``QGrid`` offset</span>
@@ -226,11 +225,11 @@
 <span class="sd">                {</span>
 <span class="sd">                    \tempo 4=60</span>
 <span class="sd">                    \time 4/4</span>
-<span class="sd">                    c&#39;4</span>
+<span class="sd">                    c'4</span>
 <span class="sd">                    \grace {</span>
-<span class="sd">                        d&#39;16</span>
+<span class="sd">                        d'16</span>
 <span class="sd">                    }</span>
-<span class="sd">                    c&#39;4</span>
+<span class="sd">                    c'4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                }</span>
@@ -260,8 +259,8 @@
 <span class="sd">                {</span>
 <span class="sd">                    \tempo 4=60</span>
 <span class="sd">                    \time 4/4</span>
-<span class="sd">                    c&#39;4</span>
-<span class="sd">                    c&#39;4</span>
+<span class="sd">                    c'4</span>
+<span class="sd">                    c'4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                }</span>
@@ -287,11 +286,11 @@
 <span class="sd">                {</span>
 <span class="sd">                    \tempo 4=60</span>
 <span class="sd">                    \time 4/4</span>
-<span class="sd">                    c&#39;4</span>
+<span class="sd">                    c'4</span>
 <span class="sd">                    \grace {</span>
 <span class="sd">                        r16</span>
 <span class="sd">                    }</span>
-<span class="sd">                    c&#39;4</span>
+<span class="sd">                    c'4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                }</span>
@@ -323,12 +322,12 @@
 <span class="sd">                {</span>
 <span class="sd">                    \tempo 4=60</span>
 <span class="sd">                    \time 4/4</span>
-<span class="sd">                    c&#39;4</span>
+<span class="sd">                    c'4</span>
 <span class="sd">                    \grace {</span>
-<span class="sd">                        c&#39;16</span>
+<span class="sd">                        c'16</span>
 <span class="sd">                    }</span>
 <span class="sd">                    r4</span>
-<span class="sd">                    c&#39;4</span>
+<span class="sd">                    c'4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                }</span>
 <span class="sd">            }</span>
@@ -354,21 +353,21 @@
 <span class="sd">                {</span>
 <span class="sd">                    \tempo 4=60</span>
 <span class="sd">                    \time 4/4</span>
-<span class="sd">                    c&#39;4</span>
-<span class="sd">                    c&#39;4</span>
-<span class="sd">                    c&#39;4</span>
+<span class="sd">                    c'4</span>
+<span class="sd">                    c'4</span>
+<span class="sd">                    c'4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                }</span>
 <span class="sd">            }</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1">### CLASS VARIABLES ###</span>
 
     <span class="vm">__slots__</span> <span class="o">=</span> <span class="p">(</span>
-        <span class="s2">&quot;_discard_grace_rest&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;_grace_duration&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;_replace_rest_with_final_grace_note&quot;</span><span class="p">,</span>
+        <span class="s2">"_discard_grace_rest"</span><span class="p">,</span>
+        <span class="s2">"_grace_duration"</span><span class="p">,</span>
+        <span class="s2">"_replace_rest_with_final_grace_note"</span><span class="p">,</span>
     <span class="p">)</span>
 
     <span class="c1">### INITIALIZER ###</span>
@@ -396,9 +395,9 @@
         <span class="p">(</span><span class="nb">tuple</span> <span class="o">|</span> <span class="kc">None</span><span class="p">),</span>
         <span class="p">(</span><span class="n">abjad</span><span class="o">.</span><span class="n">BeforeGraceContainer</span> <span class="o">|</span> <span class="kc">None</span><span class="p">),</span>
     <span class="p">]:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Calls concatenating grace handler.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="n">grace_events</span><span class="p">,</span> <span class="n">final_event</span> <span class="o">=</span> <span class="n">q_events</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">q_events</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
         <span class="n">attachments</span><span class="p">:</span> <span class="nb">tuple</span> <span class="o">|</span> <span class="kc">None</span>
         <span class="k">if</span> <span class="n">grace_events</span> <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">_replace_rest_with_final_grace_note</span><span class="p">:</span>
@@ -433,10 +432,10 @@
                 <span class="k">else</span><span class="p">:</span>
                     <span class="n">leaf</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Rest</span><span class="o">.</span><span class="n">from_duration</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">grace_duration</span><span class="p">)</span>
                 <span class="n">q_event_attachments</span> <span class="o">=</span> <span class="p">(</span>
-                    <span class="kc">None</span> <span class="k">if</span> <span class="ow">not</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">q_event</span><span class="p">,</span> <span class="s2">&quot;attachments&quot;</span><span class="p">)</span> <span class="k">else</span> <span class="n">q_event</span><span class="o">.</span><span class="n">attachments</span>
+                    <span class="kc">None</span> <span class="k">if</span> <span class="ow">not</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">q_event</span><span class="p">,</span> <span class="s2">"attachments"</span><span class="p">)</span> <span class="k">else</span> <span class="n">q_event</span><span class="o">.</span><span class="n">attachments</span>
                 <span class="p">)</span>
                 <span class="k">if</span> <span class="n">q_event_attachments</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
-                    <span class="n">abjad</span><span class="o">.</span><span class="n">annotate</span><span class="p">(</span><span class="n">leaf</span><span class="p">,</span> <span class="s2">&quot;q_event_attachments&quot;</span><span class="p">,</span> <span class="n">q_event_attachments</span><span class="p">)</span>
+                    <span class="n">abjad</span><span class="o">.</span><span class="n">annotate</span><span class="p">(</span><span class="n">leaf</span><span class="p">,</span> <span class="s2">"q_event_attachments"</span><span class="p">,</span> <span class="n">q_event_attachments</span><span class="p">)</span>
                 <span class="n">grace_container</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">leaf</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="n">grace_container</span> <span class="o">=</span> <span class="kc">None</span>
@@ -451,14 +450,14 @@
         <span class="k">for</span> <span class="n">index</span><span class="p">,</span> <span class="n">q_event</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="nb">reversed</span><span class="p">(</span><span class="n">q_events</span><span class="p">)):</span>
             <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">q_event</span><span class="p">,</span> <span class="n">_qevents</span><span class="o">.</span><span class="n">PitchedQEvent</span><span class="p">):</span>
                 <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="n">q_events</span><span class="p">)</span> <span class="o">-</span> <span class="n">index</span> <span class="o">-</span> <span class="mi">1</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;There should be at least one PitchedQEvent in q_events&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"There should be at least one PitchedQEvent in q_events"</span><span class="p">)</span>
 
     <span class="c1">### PUBLIC METHODS ###</span>
 
 <div class="viewcode-block" id="ConcatenatingGraceHandler.handle_orphaned_q_event_proxies">
 <a class="viewcode-back" href="../../api/nauert/gracehandlers.html#nauert.gracehandlers.ConcatenatingGraceHandler.handle_orphaned_q_event_proxies">[docs]</a>
     <span class="k">def</span><span class="w"> </span><span class="nf">handle_orphaned_q_event_proxies</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">last_leaf</span><span class="p">,</span> <span class="n">q_event_proxies</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">"""</span>
 <span class="sd">        Embeds orphaned ``QEvents`` into an ``AfterGraceContainer`` and</span>
 <span class="sd">        attaches it to ``last_leaf``.</span>
 
@@ -483,7 +482,7 @@
 <span class="sd">            ...     attack_point_optimizer=attack_point_optimizer,</span>
 <span class="sd">            ... )</span>
 <span class="sd">            &gt;&gt;&gt; staff = abjad.Staff([result])</span>
-<span class="sd">            &gt;&gt;&gt; score = abjad.Score([staff], name=&quot;Score&quot;)</span>
+<span class="sd">            &gt;&gt;&gt; score = abjad.Score([staff], name="Score")</span>
 <span class="sd">            &gt;&gt;&gt; abjad.show(staff) # doctest: +SKIP</span>
 
 <span class="sd">            ..  docs::</span>
@@ -497,24 +496,24 @@
 <span class="sd">                        {</span>
 <span class="sd">                            \tempo 4=60</span>
 <span class="sd">                            \time 7/8</span>
-<span class="sd">                            c&#39;4</span>
-<span class="sd">                            cs&#39;8</span>
+<span class="sd">                            c'4</span>
+<span class="sd">                            cs'8</span>
 <span class="sd">                            ~</span>
-<span class="sd">                            cs&#39;8</span>
-<span class="sd">                            d&#39;8</span>
+<span class="sd">                            cs'8</span>
+<span class="sd">                            d'8</span>
 <span class="sd">                            ~</span>
-<span class="sd">                            d&#39;8</span>
+<span class="sd">                            d'8</span>
 <span class="sd">                            \afterGrace</span>
-<span class="sd">                            ef&#39;8</span>
+<span class="sd">                            ef'8</span>
 <span class="sd">                            {</span>
-<span class="sd">                                e&#39;16</span>
-<span class="sd">                                f&#39;16</span>
+<span class="sd">                                e'16</span>
+<span class="sd">                                f'16</span>
 <span class="sd">                            }</span>
 <span class="sd">                        }</span>
 <span class="sd">                    }</span>
 <span class="sd">                }</span>
 
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="n">grace_container</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">AfterGraceContainer</span><span class="p">()</span> <span class="k">if</span> <span class="n">q_event_proxies</span> <span class="k">else</span> <span class="kc">None</span>
         <span class="n">duration</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">grace_duration</span>
         <span class="k">for</span> <span class="n">proxy</span> <span class="ow">in</span> <span class="n">q_event_proxies</span><span class="p">:</span>
@@ -526,7 +525,7 @@
                 <span class="k">else</span><span class="p">:</span>
                     <span class="n">pitches</span> <span class="o">=</span> <span class="n">q_event</span><span class="o">.</span><span class="n">pitches</span>
                     <span class="n">leaf</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Chord</span><span class="o">.</span><span class="n">from_duration_and_pitches</span><span class="p">(</span><span class="n">duration</span><span class="p">,</span> <span class="n">pitches</span><span class="p">)</span>
-                <span class="n">abjad</span><span class="o">.</span><span class="n">annotate</span><span class="p">(</span><span class="n">leaf</span><span class="p">,</span> <span class="s2">&quot;q_event_attachments&quot;</span><span class="p">,</span> <span class="n">q_event</span><span class="o">.</span><span class="n">attachments</span><span class="p">)</span>
+                <span class="n">abjad</span><span class="o">.</span><span class="n">annotate</span><span class="p">(</span><span class="n">leaf</span><span class="p">,</span> <span class="s2">"q_event_attachments"</span><span class="p">,</span> <span class="n">q_event</span><span class="o">.</span><span class="n">attachments</span><span class="p">)</span>
                 <span class="k">assert</span> <span class="n">grace_container</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
                 <span class="n">grace_container</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">leaf</span><span class="p">)</span>
         <span class="k">if</span> <span class="mi">0</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">grace_container</span><span class="p">):</span>
@@ -537,24 +536,24 @@
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">discard_grace_rest</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Boolean of whether to discard grace rests or not.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_discard_grace_rest</span>
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">grace_duration</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Duration</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Grace duration of concantenating grace handler.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_grace_duration</span>
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">replace_rest_with_final_grace_note</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Boolean of whether to replace the rest with the final (pitched) grace</span>
 <span class="sd">        note.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_replace_rest_with_final_grace_note</span></div>
 
 
@@ -562,7 +561,7 @@
 <div class="viewcode-block" id="DiscardingGraceHandler">
 <a class="viewcode-back" href="../../api/nauert/gracehandlers.html#nauert.gracehandlers.DiscardingGraceHandler">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">DiscardingGraceHandler</span><span class="p">(</span><span class="n">GraceHandler</span><span class="p">):</span>
-<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""</span>
 <span class="sd">    Discarding grace-handler.</span>
 
 <span class="sd">    Discards all but final q-event attached to an offset.</span>
@@ -590,8 +589,8 @@
 <span class="sd">                {</span>
 <span class="sd">                    \tempo 4=60</span>
 <span class="sd">                    \time 4/4</span>
-<span class="sd">                    c&#39;4</span>
-<span class="sd">                    ef&#39;4</span>
+<span class="sd">                    c'4</span>
+<span class="sd">                    ef'4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                    r4</span>
 <span class="sd">                }</span>
@@ -599,14 +598,14 @@
 
 <span class="sd">        &gt;&gt;&gt; for pqe in grace_handler.discarded_q_events[0]:</span>
 <span class="sd">        ...     pqe</span>
-<span class="sd">        PitchedQEvent(offset=Offset(Fraction(1000, 1)), pitches=(NamedPitch(&quot;cs&#39;&quot;),), index=None, attachments=())</span>
-<span class="sd">        PitchedQEvent(offset=Offset(Fraction(1001, 1)), pitches=(NamedPitch(&quot;d&#39;&quot;),), index=None, attachments=())</span>
+<span class="sd">        PitchedQEvent(offset=Offset(Fraction(1000, 1)), pitches=(NamedPitch("cs'"),), index=None, attachments=())</span>
+<span class="sd">        PitchedQEvent(offset=Offset(Fraction(1001, 1)), pitches=(NamedPitch("d'"),), index=None, attachments=())</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1">### CLASS VARIABLES ###</span>
 
-    <span class="vm">__slots__</span> <span class="o">=</span> <span class="p">(</span><span class="s2">&quot;_discarded_q_events&quot;</span><span class="p">,)</span>
+    <span class="vm">__slots__</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"_discarded_q_events"</span><span class="p">,)</span>
 
     <span class="c1">### INITIALIZER ###</span>
 
@@ -620,9 +619,9 @@
     <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span> <span class="n">q_events</span><span class="p">:</span> <span class="n">typing</span><span class="o">.</span><span class="n">Sequence</span><span class="p">[</span><span class="n">_qevents</span><span class="o">.</span><span class="n">QEvent</span><span class="p">]</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">abjad</span><span class="o">.</span><span class="n">NamedPitch</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="nb">tuple</span><span class="p">,</span> <span class="kc">None</span><span class="p">]:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Calls discarding grace handler.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">if</span> <span class="n">q_events</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]:</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">_discarded_q_events</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">q_events</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
         <span class="n">q_event</span> <span class="o">=</span> <span class="n">q_events</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
@@ -633,9 +632,9 @@
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">discarded_q_events</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">typing</span><span class="o">.</span><span class="n">Sequence</span><span class="p">[</span><span class="n">_qevents</span><span class="o">.</span><span class="n">QEvent</span><span class="p">]]:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Gets discarded QEvents.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_discarded_q_events</span></div>
 
 </pre></div>
@@ -653,9 +652,9 @@
   <div role="contentinfo">
     <p>
         
-        &copy; Copyright 2016-2025, Joséphine Wolf Oberholtzer &amp; Tsz Kiu Pang.
+        &copy; Copyright 2016-2027, Joséphine Wolf Oberholtzer &amp; Tsz Kiu Pang.
       <span class="lastupdated">
-        Last updated on Oct 31, 2025.
+        Last updated on Jan 01, 2027.
       </span>
 
     </p>

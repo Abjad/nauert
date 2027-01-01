@@ -6,21 +6,20 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>heuristics &mdash; Nauert  documentation</title>
+  <title>heuristics &mdash; Nauert 4.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/abjad.css?v=582143d1" />
       <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
       <link rel="stylesheet" type="text/css" href="../../_static/uqbar.css?v=e6773f5c" />
 
   
-    <link rel="canonical" href="https://abjad.github.io/nauertapi/nauert/heuristics.html"/>
+    <link rel="canonical" href="https://abjad.github.io/nauert/api/nauert/heuristics.html" />
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="../../_static/doctools.js?v=9bcbadda"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-      <script src="../../_static/ga.js"></script>
+      <script src="../../_static/documentation_options.js?v=9f5556dd"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../_static/toggleprompt.js?v=5801b3bb"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -33,11 +32,11 @@
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #BB2299" >
+        <div class="wy-side-nav-search"  style="background: #004488" >
 
 
     <a href="../../index.html" class="icon icon-home" alt="Documentation
-    Home"> Nauert 3.31
+    Home"> Nauert 4.0
 
 
 
@@ -64,7 +63,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #BB2299" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #004488" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="../../index.html">Nauert</a>
       </nav>
@@ -82,7 +81,7 @@
   <section id="module-nauert.heuristics">
 <span id="heuristics"></span><span id="nauert-heuristics"></span><h1>heuristics<a class="headerlink" href="#module-nauert.heuristics" title="Link to this heading"></a></h1>
 <div class="svg-container docutils container">
-<div class="graphviz"><object data="../../_images/inheritance-55218fe8cbbb8ef23bff3717da1e05a3e4d0088e.svg" type="image/svg+xml" class="inheritance graphviz">
+<div class="graphviz"><object data="../../_images/inheritance-ba64b47bff6ef215f200b2fe43d2f0caac60a272.svg" type="image/svg+xml" class="inheritance graphviz">
 <p class="warning">digraph InheritanceGraph {
     graph [bgcolor=transparent,
         color=lightsteelblue2,
@@ -115,7 +114,7 @@
     subgraph cluster_builtins {
         graph [label=builtins];
         node [color=2];
-        &quot;builtins.object&quot; [URL=&quot;https://docs.python.org/3/library/functions.html#object&quot;,
+        &quot;builtins.object&quot; [URL=&quot;https://docs.python.org/3/builtins/functions.html#object&quot;,
             label=object,
             target=_top];
     }
@@ -150,7 +149,7 @@
 </table>
 <dl class="py class">
 <dt class="sig sig-object py" id="nauert.heuristics.Heuristic">
-<em class="property"><span class="pre">abstract</span> </em><em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">nauert.heuristics.</span></span><span class="sig-name descname"><span class="pre">Heuristic</span></span><a class="reference internal" href="../../_modules/nauert/heuristics.html#Heuristic"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.heuristics.Heuristic" title="Link to this definition"></a></dt>
+<em class="property"><span class="pre">abstract</span> </em><span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">nauert.heuristics.</span></span><span class="sig-name descname"><span class="pre">Heuristic</span></span><a class="reference internal" href="../../_modules/nauert/heuristics.html#Heuristic"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.heuristics.Heuristic" title="Link to this definition"></a></dt>
 <dd><p>Abstract heuristic.</p>
 <p>Heuristics rank Q-grids according to the criteria they encapsulate.</p>
 <p>Heuristics provide the means by which the quantizer selects a single
@@ -167,7 +166,7 @@ represent that beat.</p>
 <hr/><p class="class-header rubric">Special methods</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="nauert.heuristics.Heuristic.__call__">
-<em class="property"><span class="pre">overridden</span> </em><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">q_target_beats</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#tuple" title="(in Python v3.14)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="qtargetitems.html#nauert.qtargetitems.QTargetBeat" title="nauert.qtargetitems.QTargetBeat"><span class="pre">QTargetBeat</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#tuple" title="(in Python v3.14)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="qtargetitems.html#nauert.qtargetitems.QTargetBeat" title="nauert.qtargetitems.QTargetBeat"><span class="pre">QTargetBeat</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="reference internal" href="../../_modules/nauert/heuristics.html#Heuristic.__call__"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.heuristics.Heuristic.__call__" title="Link to this definition"></a></dt>
+<em class="property"><span class="pre">overridden</span> </em><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">q_target_beats</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="qtargetitems.html#nauert.qtargetitems.QTargetBeat" title="nauert.qtargetitems.QTargetBeat"><span class="pre">QTargetBeat</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="qtargetitems.html#nauert.qtargetitems.QTargetBeat" title="nauert.qtargetitems.QTargetBeat"><span class="pre">QTargetBeat</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="reference internal" href="../../_modules/nauert/heuristics.html#Heuristic.__call__"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.heuristics.Heuristic.__call__" title="Link to this definition"></a></dt>
 <dd><p>Calls heuristic.</p>
 </dd></dl>
 
@@ -183,7 +182,7 @@ represent that beat.</p>
 </table>
 <dl class="py class">
 <dt class="sig sig-object py" id="nauert.heuristics.DistanceHeuristic">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">nauert.heuristics.</span></span><span class="sig-name descname"><span class="pre">DistanceHeuristic</span></span><a class="reference internal" href="../../_modules/nauert/heuristics.html#DistanceHeuristic"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.heuristics.DistanceHeuristic" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">nauert.heuristics.</span></span><span class="sig-name descname"><span class="pre">DistanceHeuristic</span></span><a class="reference internal" href="../../_modules/nauert/heuristics.html#DistanceHeuristic"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#nauert.heuristics.DistanceHeuristic" title="Link to this definition"></a></dt>
 <dd><p>Distance heuristic.</p>
 <p>Considers only the computed distance of each <code class="docutils literal notranslate"><span class="pre">QGrid</span></code> and the number of
 leaves of that <code class="docutils literal notranslate"><span class="pre">QGrid</span></code> when choosing the optimal <code class="docutils literal notranslate"><span class="pre">QGrid</span></code> for a given
@@ -199,7 +198,7 @@ be selected.</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">voice</span> <span class="o">=</span> <span class="n">nauert</span><span class="o">.</span><span class="n">quantize</span><span class="p">(</span><span class="n">q_event_sequence</span><span class="p">,</span> <span class="n">heuristic</span><span class="o">=</span><span class="n">heuristic</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">staff</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Staff</span><span class="p">([</span><span class="n">voice</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">score</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Score</span><span class="p">([</span><span class="n">staff</span><span class="p">])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
@@ -209,7 +208,7 @@ be selected.</p>
 <div class="inherited docutils container">
 <dl class="py method">
 <dt class="sig sig-object py" id="nauert.heuristics.DistanceHeuristic.__call__">
-<span class="sig-prename descclassname"><span class="pre">(</span><a class="reference internal" href="#nauert.heuristics.Heuristic" title="nauert.heuristics.Heuristic"><code class="descclassname docutils literal notranslate"><span class="pre">Heuristic</span></code></a><span class="pre">).</span></span><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">q_target_beats</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#tuple" title="(in Python v3.14)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="qtargetitems.html#nauert.qtargetitems.QTargetBeat" title="nauert.qtargetitems.QTargetBeat"><span class="pre">QTargetBeat</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#tuple" title="(in Python v3.14)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="qtargetitems.html#nauert.qtargetitems.QTargetBeat" title="nauert.qtargetitems.QTargetBeat"><span class="pre">QTargetBeat</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#nauert.heuristics.DistanceHeuristic.__call__" title="Link to this definition"></a></dt>
+<span class="sig-prename descclassname"><span class="pre">(</span><a class="reference internal" href="#nauert.heuristics.Heuristic" title="nauert.heuristics.Heuristic"><code class="descclassname docutils literal notranslate"><span class="pre">Heuristic</span></code></a><span class="pre">).</span></span><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">q_target_beats</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="qtargetitems.html#nauert.qtargetitems.QTargetBeat" title="nauert.qtargetitems.QTargetBeat"><span class="pre">QTargetBeat</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="qtargetitems.html#nauert.qtargetitems.QTargetBeat" title="nauert.qtargetitems.QTargetBeat"><span class="pre">QTargetBeat</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#nauert.heuristics.DistanceHeuristic.__call__" title="Link to this definition"></a></dt>
 <dd><p>Calls heuristic.</p>
 </dd></dl>
 
@@ -242,9 +241,9 @@ be selected.</p>
   <div role="contentinfo">
     <p>
         
-        &copy; Copyright 2016-2025, Joséphine Wolf Oberholtzer &amp; Tsz Kiu Pang.
+        &copy; Copyright 2016-2027, Joséphine Wolf Oberholtzer &amp; Tsz Kiu Pang.
       <span class="lastupdated">
-        Last updated on Oct 31, 2025.
+        Last updated on Jan 01, 2027.
       </span>
 
     </p>

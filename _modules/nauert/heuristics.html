@@ -5,21 +5,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>nauert.heuristics &mdash; Nauert  documentation</title>
+  <title>nauert.heuristics &mdash; Nauert 4.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/abjad.css?v=582143d1" />
       <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
       <link rel="stylesheet" type="text/css" href="../../_static/uqbar.css?v=e6773f5c" />
 
   
-    <link rel="canonical" href="https://abjad.github.io/nauert_modules/nauert/heuristics.html"/>
+    <link rel="canonical" href="https://abjad.github.io/nauert/_modules/nauert/heuristics.html" />
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="../../_static/doctools.js?v=9bcbadda"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-      <script src="../../_static/ga.js"></script>
+      <script src="../../_static/documentation_options.js?v=9f5556dd"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../_static/toggleprompt.js?v=5801b3bb"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -30,11 +29,11 @@
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #BB2299" >
+        <div class="wy-side-nav-search"  style="background: #004488" >
 
 
     <a href="../../index.html" class="icon icon-home" alt="Documentation
-    Home"> Nauert 3.31
+    Home"> Nauert 4.0
 
 
 
@@ -61,7 +60,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #BB2299" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #004488" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="../../index.html">Nauert</a>
       </nav>
@@ -86,7 +85,7 @@
 <div class="viewcode-block" id="Heuristic">
 <a class="viewcode-back" href="../../api/nauert/heuristics.html#nauert.heuristics.Heuristic">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">Heuristic</span><span class="p">(</span><span class="n">abc</span><span class="o">.</span><span class="n">ABC</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Abstract heuristic.</span>
 
 <span class="sd">    Heuristics rank Q-grids according to the criteria they encapsulate.</span>
@@ -94,7 +93,7 @@
 <span class="sd">    Heuristics provide the means by which the quantizer selects a single</span>
 <span class="sd">    ``QGrid`` from all computed ``QGrids`` for any given ``QTargetBeat`` to</span>
 <span class="sd">    represent that beat.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1">### CLASS VARIABLES ###</span>
 
@@ -112,9 +111,9 @@
     <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span> <span class="n">q_target_beats</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">_qtargetitems</span><span class="o">.</span><span class="n">QTargetBeat</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">_qtargetitems</span><span class="o">.</span><span class="n">QTargetBeat</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Calls heuristic.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">q_target_beats</span><span class="p">)</span>
         <span class="k">assert</span> <span class="nb">all</span><span class="p">(</span><span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">_qtargetitems</span><span class="o">.</span><span class="n">QTargetBeat</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">q_target_beats</span><span class="p">)</span>
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_process</span><span class="p">(</span><span class="n">q_target_beats</span><span class="p">)</span></div>
@@ -133,7 +132,7 @@
 <div class="viewcode-block" id="DistanceHeuristic">
 <a class="viewcode-back" href="../../api/nauert/heuristics.html#nauert.heuristics.DistanceHeuristic">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">DistanceHeuristic</span><span class="p">(</span><span class="n">Heuristic</span><span class="p">):</span>
-<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""</span>
 <span class="sd">    Distance heuristic.</span>
 
 <span class="sd">    Considers only the computed distance of each ``QGrid`` and the number of</span>
@@ -164,20 +163,20 @@
 <span class="sd">                {</span>
 <span class="sd">                    \tempo 4=60</span>
 <span class="sd">                    \time 4/4</span>
-<span class="sd">                    c&#39;4</span>
-<span class="sd">                    cs&#39;4</span>
-<span class="sd">                    d&#39;4</span>
-<span class="sd">                    ef&#39;4</span>
+<span class="sd">                    c'4</span>
+<span class="sd">                    cs'4</span>
+<span class="sd">                    d'4</span>
+<span class="sd">                    ef'4</span>
 <span class="sd">                }</span>
 <span class="sd">                {</span>
-<span class="sd">                    e&#39;4</span>
-<span class="sd">                    f&#39;4</span>
-<span class="sd">                    fs&#39;4</span>
-<span class="sd">                    g&#39;4</span>
+<span class="sd">                    e'4</span>
+<span class="sd">                    f'4</span>
+<span class="sd">                    fs'4</span>
+<span class="sd">                    g'4</span>
 <span class="sd">                }</span>
 <span class="sd">            }</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1">### CLASS VARIABLES ###</span>
 
@@ -214,9 +213,9 @@
   <div role="contentinfo">
     <p>
         
-        &copy; Copyright 2016-2025, Joséphine Wolf Oberholtzer &amp; Tsz Kiu Pang.
+        &copy; Copyright 2016-2027, Joséphine Wolf Oberholtzer &amp; Tsz Kiu Pang.
       <span class="lastupdated">
-        Last updated on Oct 31, 2025.
+        Last updated on Jan 01, 2027.
       </span>
 
     </p>

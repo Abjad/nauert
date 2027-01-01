@@ -40,9 +40,6 @@ qgrid
 
       __call__
       __copy__
-      __eq__
-      __hash__
-      __repr__
       distance
       fit_q_events
       leaves
@@ -66,12 +63,6 @@ qgrid
    .. automethod:: QGrid.__call__
 
    .. automethod:: QGrid.__copy__
-
-   .. automethod:: QGrid.__eq__
-
-   .. automethod:: QGrid.__hash__
-
-   .. automethod:: QGrid.__repr__
 
    .. raw:: html
 
@@ -167,10 +158,6 @@ qgrid
    .. container:: inherited
 
       .. automethod:: QGridContainer.__radd__
-
-   .. container:: inherited
-
-      .. automethod:: QGridContainer.__repr__
 
    .. container:: inherited
 
@@ -309,7 +296,6 @@ qgrid
 
       __call__
       __graph__
-      __repr__
       is_divisible
       preceding_q_event_proxies
       q_event_proxies
@@ -326,8 +312,6 @@ qgrid
    .. automethod:: QGridLeaf.__call__
 
    .. automethod:: QGridLeaf.__graph__
-
-   .. automethod:: QGridLeaf.__repr__
 
    .. raw:: html
 

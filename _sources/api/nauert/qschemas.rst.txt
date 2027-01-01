@@ -100,7 +100,6 @@ qschemas
    .. autosummary::
       :nosignatures:
 
-      __repr__
       beatspan
       item_class
       target_class
@@ -120,8 +119,6 @@ qschemas
    .. container:: inherited
 
       .. automethod:: BeatwiseQSchema.__getitem__
-
-   .. automethod:: BeatwiseQSchema.__repr__
 
    .. raw:: html
 
@@ -162,7 +159,6 @@ qschemas
    .. autosummary::
       :nosignatures:
 
-      __repr__
       item_class
       target_class
       target_item_class
@@ -183,8 +179,6 @@ qschemas
    .. container:: inherited
 
       .. automethod:: MeasurewiseQSchema.__getitem__
-
-   .. automethod:: MeasurewiseQSchema.__repr__
 
    .. raw:: html
 

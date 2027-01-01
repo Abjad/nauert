@@ -13,8 +13,6 @@ Nauert API
 .. rubric:: :ref:`nauert <nauert>`
    :class: section-header
 
-Extension for quantizing rhythm, based on Paul Nauert's Q-Grid technique.
-
 .. raw:: html
 
    <hr/>

@@ -52,7 +52,7 @@
 
 <ns0:g id="node2" class="node">
 <ns0:title>builtins.object</ns0:title>
-<ns0:g id="a_node2"><ns0:a ns1:href="https://docs.python.org/3/library/functions.html#object" ns1:title="object" target="_top">
+<ns0:g id="a_node2"><ns0:a ns1:href="https://docs.python.org/3/builtins/functions.html#object" ns1:title="object" target="_top">
 <ns0:path fill="#b3cde3" stroke="#b3cde3" stroke-width="2" d="M51.58,-67C51.58,-67 22.67,-67 22.67,-67 19.33,-67 16,-63.67 16,-60.33 16,-60.33 16,-53.67 16,-53.67 16,-50.33 19.33,-47 22.67,-47 22.67,-47 51.58,-47 51.58,-47 54.92,-47 58.25,-50.33 58.25,-53.67 58.25,-53.67 58.25,-60.33 58.25,-60.33 58.25,-63.67 54.92,-67 51.58,-67" />
 <ns0:text xml:space="preserve" text-anchor="middle" x="37.12" y="-53.5" font-family="Arial" font-size="10.00">object</ns0:text>
 </ns0:a>

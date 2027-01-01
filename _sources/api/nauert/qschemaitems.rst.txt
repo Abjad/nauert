@@ -75,17 +75,7 @@ qschemaitems
    .. autosummary::
       :nosignatures:
 
-      __repr__
       beatspan
-
-   .. raw:: html
-
-      <hr/>
-
-   .. rubric:: Special methods
-      :class: class-header
-
-   .. automethod:: BeatwiseQSchemaItem.__repr__
 
    .. raw:: html
 
@@ -116,19 +106,9 @@ qschemaitems
    .. autosummary::
       :nosignatures:
 
-      __repr__
       beatspan
       time_signature
       use_full_measure
-
-   .. raw:: html
-
-      <hr/>
-
-   .. rubric:: Special methods
-      :class: class-header
-
-   .. automethod:: MeasurewiseQSchemaItem.__repr__
 
    .. raw:: html
 
