@@ -1,5 +1,5 @@
-Nauert 3.31
-===========
+Nauert 4.0
+==========
 
 [![Python 3.14](
     https://img.shields.io/badge/python-3.14-blue.svg)](

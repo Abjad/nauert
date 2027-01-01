@@ -36,7 +36,6 @@ from .searchtrees import SearchTree, UnweightedSearchTree, WeightedSearchTree
 
 __all__ = [
     "__version__",
-    "__version_info__",
     "AttackPointOptimizer",
     "BeatwiseQSchema",
     "BeatwiseQSchemaItem",

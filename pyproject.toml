@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nauert"
-version = "3.31"
+version = "4.0"
 description = "Nauert extends Abjad with tools for rhythm quantization."
 license = "MIT"
 license-files = ["LICENSE"]
@@ -18,7 +18,7 @@ classifiers = [
     "Topic :: Artistic Software"
 ]
 dependencies = [
-    "abjad>=3.31"
+    "abjad>=4.0"
 ]
 
 [[project.authors]]
@@ -30,7 +30,7 @@ name = "Tsz Kiu Pang"
 email = "osamupang@gmail.com"
 
 [project.urls]
-Homepage = "http://nauert.github.io"
+Homepage = "https://abjad.github.io/nauert/"
 
 [tool.pytest.ini_options]
 addopts = "--doctest-modules"
